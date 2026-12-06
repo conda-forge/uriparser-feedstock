@@ -34,7 +34,7 @@ about:
   home: https://uriparser.github.io/
   license: BSD-3-Clause
   license_family: BSD
-  license_file: COPYING
+  license_file: COPYING.BSD-3-Clause
   summary: RFC 3986 compliant URI parsing and handling library written in C89
 
   description: |
