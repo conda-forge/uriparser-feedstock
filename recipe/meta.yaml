@@ -1,17 +1,15 @@
-{% set name = "uriparser" %}
 {% set version = "0.9.8" %}
 
 package:
-  name: {{ name|lower }}
+  name: uriparser
   version: {{ version }}
 
 source:
-  url: https://github.com/{{ name }}/{{ name }}/archive/{{ name }}-{{ version }}.tar.gz
+  url: https://github.com/uriparser/uriparser/archive/uriparser-{{ version }}.tar.gz
   sha256: d6289387eaf2495e38ed80d709ad673fe04d63fad707badfee96f3d2dabc7c35
 
 build:
-  number: 0
-  skip: true  # [win and vc<14]
+  number: 1
   run_exports:
     - {{ pin_subpackage("uriparser", max_pin="x") }}
 
@@ -50,3 +48,4 @@ extra:
   recipe-maintainers:
     - kkraus14
     - mariusvniekerk
+    - h-vetinari
